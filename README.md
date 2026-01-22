@@ -1,0 +1,2 @@
+# regras
+regras gerais
